@@ -52,7 +52,7 @@ Route::prefix('admin')->middleware(['auth', 'role:admin'])->group(function () {
     Route::get('/dashboard', function () {
         return view('admin.dashboard');
     })->name('admin.dashboard');
-    Route::get('/integrity', [\App\Http\Controllers\Admin\IntegrityController::class, 'index'])->name('admin.integrity');
+   
     // Classes
     Route::resource('classes', ClassController::class);
     
